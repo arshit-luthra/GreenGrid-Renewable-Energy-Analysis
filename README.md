@@ -1,6 +1,6 @@
 # GreenGrid: India's Renewable Energy Transition & Sustainability Analysis
 
-A two-person MCA Data Science Foundation project exploring State/UT-wise renewable-energy installed capacity across India.
+This project exploring State/UT-wise renewable-energy installed capacity across India.
 
 ## Project overview
 
